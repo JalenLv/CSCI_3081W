@@ -15,7 +15,7 @@
 	url = github:csci-3081-20-f26/csci-3081-students-sprint-2-design-group-9.git
 [submodule "Projs/GopherGIS"]
 	path = Projs/GopherGIS
-	url = github:JalenLv/GopherGIS.git
+	url = github:csci-3081-20-f26/GopherGIS.git
 [submodule "Projs/ExportTo3DPrint"]
 	path = Projs/ExportTo3DPrint
 	url = github:csci-3081-20-f26/ExportTo3DPrint.git
