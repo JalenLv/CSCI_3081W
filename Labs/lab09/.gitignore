@@ -1,0 +1,11 @@
+.DS_Store
+image.o
+image_processor
+main.o
+
+data/*
+!data/dog.png
+!data/statue.png
+!data/uml-a.png
+!data/uml-b.png
+!data/uml-c.png

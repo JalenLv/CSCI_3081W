@@ -1,0 +1,711 @@
+{
+ "version": 0.6,
+ "generator": "hand-made test fixture for poc/measured-heights/tests (Overpass out geom layout)",
+ "osm3s": {
+  "timestamp_osm_base": "2026-10-16T00:00:00Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "way",
+   "id": 1001,
+   "bounds": {
+    "minlat": 44.971,
+    "minlon": -93.239,
+    "maxlat": 44.9714,
+    "maxlon": -93.2384
+   },
+   "nodes": [
+    10010,
+    10011,
+    10012,
+    10013,
+    10010
+   ],
+   "geometry": [
+    {
+     "lat": 44.971,
+     "lon": -93.239
+    },
+    {
+     "lat": 44.971,
+     "lon": -93.2384
+    },
+    {
+     "lat": 44.9714,
+     "lon": -93.2384
+    },
+    {
+     "lat": 44.9714,
+     "lon": -93.239
+    },
+    {
+     "lat": 44.971,
+     "lon": -93.239
+    }
+   ],
+   "tags": {
+    "building": "yes",
+    "name": "Gopher Tower",
+    "official_name": "Gopher Memorial Tower",
+    "alt_name": "Big Tower;The Tower",
+    "height": "120 ft",
+    "building:levels": "10"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 2001,
+   "bounds": {
+    "minlat": 44.972,
+    "minlon": -93.238,
+    "maxlat": 44.973,
+    "maxlon": -93.2365
+   },
+   "members": [
+    {
+     "type": "way",
+     "ref": 3001,
+     "role": "outer",
+     "geometry": [
+      {
+       "lat": 44.972,
+       "lon": -93.238
+      },
+      {
+       "lat": 44.972,
+       "lon": -93.2365
+      },
+      {
+       "lat": 44.973,
+       "lon": -93.2365
+      }
+     ]
+    },
+    {
+     "type": "way",
+     "ref": 3002,
+     "role": "outer",
+     "geometry": [
+      {
+       "lat": 44.972,
+       "lon": -93.238
+      },
+      {
+       "lat": 44.973,
+       "lon": -93.238
+      },
+      {
+       "lat": 44.973,
+       "lon": -93.2365
+      }
+     ]
+    },
+    {
+     "type": "way",
+     "ref": 3003,
+     "role": "inner",
+     "geometry": [
+      {
+       "lat": 44.9723,
+       "lon": -93.2376
+      },
+      {
+       "lat": 44.9723,
+       "lon": -93.2369
+      },
+      {
+       "lat": 44.9727,
+       "lon": -93.2369
+      },
+      {
+       "lat": 44.9727,
+       "lon": -93.2376
+      },
+      {
+       "lat": 44.9723,
+       "lon": -93.2376
+      }
+     ]
+    }
+   ],
+   "tags": {
+    "type": "multipolygon",
+    "building": "university",
+    "name": "Courtyard Hall",
+    "short_name": "CH",
+    "building:levels": "4"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1002,
+   "bounds": {
+    "minlat": 44.974,
+    "minlon": -93.2395,
+    "maxlat": 44.9743,
+    "maxlon": -93.239
+   },
+   "nodes": [
+    10020,
+    10021,
+    10022,
+    10023,
+    10020
+   ],
+   "geometry": [
+    {
+     "lat": 44.974,
+     "lon": -93.2395
+    },
+    {
+     "lat": 44.974,
+     "lon": -93.239
+    },
+    {
+     "lat": 44.9743,
+     "lon": -93.239
+    },
+    {
+     "lat": 44.9743,
+     "lon": -93.2395
+    },
+    {
+     "lat": 44.974,
+     "lon": -93.2395
+    }
+   ],
+   "tags": {
+    "building": "yes",
+    "name": "West Building",
+    "building:levels": "3"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1003,
+   "bounds": {
+    "minlat": 44.9702,
+    "minlon": -93.232,
+    "maxlat": 44.9705,
+    "maxlon": -93.2315
+   },
+   "nodes": [
+    10030,
+    10031,
+    10032,
+    10033,
+    10030
+   ],
+   "geometry": [
+    {
+     "lat": 44.9702,
+     "lon": -93.232
+    },
+    {
+     "lat": 44.9702,
+     "lon": -93.2315
+    },
+    {
+     "lat": 44.9705,
+     "lon": -93.2315
+    },
+    {
+     "lat": 44.9705,
+     "lon": -93.232
+    },
+    {
+     "lat": 44.9702,
+     "lon": -93.232
+    }
+   ],
+   "tags": {
+    "building": "commercial",
+    "name": "West Building"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1004,
+   "bounds": {
+    "minlat": 44.9735,
+    "minlon": -93.235,
+    "maxlat": 44.9738,
+    "maxlon": -93.2344
+   },
+   "nodes": [
+    10040,
+    10041,
+    10042,
+    10043,
+    10040
+   ],
+   "geometry": [
+    {
+     "lat": 44.9735,
+     "lon": -93.235
+    },
+    {
+     "lat": 44.9735,
+     "lon": -93.2344
+    },
+    {
+     "lat": 44.9738,
+     "lon": -93.2344
+    },
+    {
+     "lat": 44.9738,
+     "lon": -93.235
+    },
+    {
+     "lat": 44.9735,
+     "lon": -93.235
+    }
+   ],
+   "tags": {
+    "building": "apartments",
+    "name": "Stadium Village Lofts",
+    "height": "18",
+    "building:levels": "6"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1005,
+   "bounds": {
+    "minlat": 44.9745,
+    "minlon": -93.235,
+    "maxlat": 44.97452,
+    "maxlon": -93.23497
+   },
+   "nodes": [
+    10050,
+    10051,
+    10052,
+    10053,
+    10050
+   ],
+   "geometry": [
+    {
+     "lat": 44.9745,
+     "lon": -93.235
+    },
+    {
+     "lat": 44.9745,
+     "lon": -93.23497
+    },
+    {
+     "lat": 44.97452,
+     "lon": -93.23497
+    },
+    {
+     "lat": 44.97452,
+     "lon": -93.235
+    },
+    {
+     "lat": 44.9745,
+     "lon": -93.235
+    }
+   ],
+   "tags": {
+    "building": "kiosk",
+    "name": "Ticket Booth"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1006,
+   "bounds": {
+    "minlat": 44.9746,
+    "minlon": -93.234,
+    "maxlat": 44.97461,
+    "maxlon": -93.23398
+   },
+   "nodes": [
+    10060,
+    10061,
+    10062,
+    10063,
+    10060
+   ],
+   "geometry": [
+    {
+     "lat": 44.9746,
+     "lon": -93.234
+    },
+    {
+     "lat": 44.9746,
+     "lon": -93.23398
+    },
+    {
+     "lat": 44.97461,
+     "lon": -93.23398
+    },
+    {
+     "lat": 44.97461,
+     "lon": -93.234
+    },
+    {
+     "lat": 44.9746,
+     "lon": -93.234
+    }
+   ],
+   "tags": {
+    "building": "shed"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1007,
+   "bounds": {
+    "minlat": 44.9715,
+    "minlon": -93.236,
+    "maxlat": 44.9718,
+    "maxlon": -93.2352
+   },
+   "nodes": [
+    10070,
+    10071,
+    10072,
+    10073,
+    10070
+   ],
+   "geometry": [
+    {
+     "lat": 44.9715,
+     "lon": -93.236
+    },
+    {
+     "lat": 44.9715,
+     "lon": -93.2352
+    },
+    {
+     "lat": 44.9718,
+     "lon": -93.2352
+    },
+    {
+     "lat": 44.9718,
+     "lon": -93.236
+    },
+    {
+     "lat": 44.9715,
+     "lon": -93.236
+    }
+   ],
+   "tags": {
+    "building": "university",
+    "name": "Pillsbury Hall",
+    "building:levels": "3"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1008,
+   "bounds": {
+    "minlat": 44.9705,
+    "minlon": -93.237,
+    "maxlat": 44.9708,
+    "maxlon": -93.2364
+   },
+   "nodes": [
+    10080,
+    10081,
+    10082,
+    10083,
+    10080
+   ],
+   "geometry": [
+    {
+     "lat": 44.9705,
+     "lon": -93.237
+    },
+    {
+     "lat": 44.9705,
+     "lon": -93.2364
+    },
+    {
+     "lat": 44.9708,
+     "lon": -93.2364
+    },
+    {
+     "lat": 44.9708,
+     "lon": -93.237
+    },
+    {
+     "lat": 44.9705,
+     "lon": -93.237
+    }
+   ],
+   "tags": {
+    "building": "university",
+    "name": "Smith Hall",
+    "building:levels": "2"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1009,
+   "bounds": {
+    "minlat": 44.9712,
+    "minlon": -93.233,
+    "maxlat": 44.9716,
+    "maxlon": -93.2322
+   },
+   "nodes": [
+    10090,
+    10091,
+    10092,
+    10093,
+    10090
+   ],
+   "geometry": [
+    {
+     "lat": 44.9712,
+     "lon": -93.233
+    },
+    {
+     "lat": 44.9712,
+     "lon": -93.2322
+    },
+    {
+     "lat": 44.9716,
+     "lon": -93.2322
+    },
+    {
+     "lat": 44.9716,
+     "lon": -93.233
+    },
+    {
+     "lat": 44.9712,
+     "lon": -93.233
+    }
+   ],
+   "tags": {
+    "building": "hospital",
+    "name": "Mayo Annex",
+    "old_name": "Old Main Annex",
+    "height": "25",
+    "building:levels": "6"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1010,
+   "bounds": {
+    "minlat": 44.9744,
+    "minlon": -93.232,
+    "maxlat": 44.9748,
+    "maxlon": -93.2312
+   },
+   "nodes": [
+    10100,
+    10101,
+    10102,
+    10103,
+    10100
+   ],
+   "geometry": [
+    {
+     "lat": 44.9744,
+     "lon": -93.232
+    },
+    {
+     "lat": 44.9744,
+     "lon": -93.2312
+    },
+    {
+     "lat": 44.9748,
+     "lon": -93.2312
+    },
+    {
+     "lat": 44.9748,
+     "lon": -93.232
+    },
+    {
+     "lat": 44.9744,
+     "lon": -93.232
+    }
+   ],
+   "tags": {
+    "building": "residential",
+    "name": "River Tower",
+    "height": "41 m",
+    "building:levels": "12"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1011,
+   "bounds": {
+    "minlat": 44.973,
+    "minlon": -93.234,
+    "maxlat": 44.97302,
+    "maxlon": -93.233
+   },
+   "nodes": [
+    10110,
+    10111,
+    10112,
+    10113,
+    10110
+   ],
+   "geometry": [
+    {
+     "lat": 44.973,
+     "lon": -93.234
+    },
+    {
+     "lat": 44.973,
+     "lon": -93.233
+    },
+    {
+     "lat": 44.97302,
+     "lon": -93.233
+    },
+    {
+     "lat": 44.97302,
+     "lon": -93.234
+    },
+    {
+     "lat": 44.973,
+     "lon": -93.234
+    }
+   ],
+   "tags": {
+    "building": "bridge",
+    "name": "Washington Avenue Skyway",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1012,
+   "bounds": {
+    "minlat": 44.9748,
+    "minlon": -93.236,
+    "maxlat": 44.9753,
+    "maxlon": -93.2354
+   },
+   "nodes": [
+    10120,
+    10121,
+    10122,
+    10123,
+    10120
+   ],
+   "geometry": [
+    {
+     "lat": 44.9748,
+     "lon": -93.236
+    },
+    {
+     "lat": 44.9748,
+     "lon": -93.2354
+    },
+    {
+     "lat": 44.9753,
+     "lon": -93.2354
+    },
+    {
+     "lat": 44.9753,
+     "lon": -93.236
+    },
+    {
+     "lat": 44.9748,
+     "lon": -93.236
+    }
+   ],
+   "tags": {
+    "building": "house",
+    "name": "Boundary House"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1013,
+   "bounds": {
+    "minlat": 44.9732,
+    "minlon": -93.231,
+    "maxlat": 44.9734,
+    "maxlon": -93.2306
+   },
+   "nodes": [
+    10130,
+    10131,
+    10132,
+    10133,
+    10130
+   ],
+   "geometry": [
+    {
+     "lat": 44.9732,
+     "lon": -93.231
+    },
+    {
+     "lat": 44.9732,
+     "lon": -93.2306
+    },
+    {
+     "lat": 44.9734,
+     "lon": -93.2306
+    },
+    {
+     "lat": 44.9734,
+     "lon": -93.231
+    },
+    {
+     "lat": 44.9732,
+     "lon": -93.231
+    }
+   ],
+   "tags": {
+    "building": "commercial",
+    "name": "Al's Breakfast",
+    "building:levels": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1999,
+   "bounds": {
+    "minlat": 44.9701,
+    "minlon": -93.2399,
+    "maxlat": 44.9702,
+    "maxlon": -93.2398
+   },
+   "nodes": [
+    19990,
+    19991,
+    19992,
+    19993,
+    19990
+   ],
+   "geometry": [
+    {
+     "lat": 44.9701,
+     "lon": -93.2399
+    },
+    {
+     "lat": 44.9701,
+     "lon": -93.2398
+    },
+    {
+     "lat": 44.9702,
+     "lon": -93.2398
+    },
+    {
+     "lat": 44.9702,
+     "lon": -93.2399
+    },
+    {
+     "lat": 44.9701,
+     "lon": -93.2399
+    }
+   ],
+   "tags": {
+    "building": "no",
+    "name": "Not A Building"
+   }
+  }
+ ]
+}

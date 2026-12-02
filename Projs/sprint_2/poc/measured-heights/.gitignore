@@ -1,0 +1,3 @@
+# Python bytecode written when the scripts or tests run (the lidar cache is
+# ignored by the repository's top-level .gitignore).
+__pycache__/

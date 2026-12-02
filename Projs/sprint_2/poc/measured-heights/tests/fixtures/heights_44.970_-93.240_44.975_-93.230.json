@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "generated_utc": "2026-11-18T12:00:00Z",
+    "scene_bbox": [
+      44.97,
+      -93.24,
+      44.975,
+      -93.23
+    ],
+    "footprints_file": "buildings_44.970_-93.240_44.975_-93.230.json",
+    "lidar": {
+      "dataset": "MN_CentralMissRiver_4_B22",
+      "year": 2022,
+      "source": "USGS 3DEP",
+      "ept": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/MN_CentralMissRiver_4_B22/ept.json"
+    },
+    "method": {
+      "height_percentile": 95,
+      "inward_buffer_m": 1.0,
+      "excluded_classes": [
+        2,
+        7,
+        9,
+        18,
+        20
+      ],
+      "hag_filter": "filters.hag_nn",
+      "min_points": 50,
+      "min_height_m": 2.0,
+      "work_crs": "EPSG:32615"
+    },
+    "counts": {
+      "total": 14,
+      "measured": 11,
+      "too_few_points": 2,
+      "not_elevated": 1
+    },
+    "flags": {
+      "full_outline_fallback": {
+        "buildings": 2,
+        "meaning": "the footprint is too small or narrow for the inward buffer, so its whole outline was used; points along the outline (walls, a taller neighbour it touches) are counted"
+      },
+      "suspect_height": {
+        "buildings": 0,
+        "meaning": "full_outline_fallback, and the height is more than 10 m above the median point height: probably points of a taller neighbour, so the height is likely too high"
+      },
+      "raised": {
+        "buildings": 1,
+        "meaning": "OSM tags say it does not reach the ground (building:min_level or min_height above 0, a bridge tag, man_made=bridge or building=bridge); the height is to its top, and a flat block would fill the space under it"
+      },
+      "roof_only": {
+        "buildings": 0,
+        "meaning": "building=roof, a roof without walls; the height is to the roof, and a flat block would fill the open space under it"
+      }
+    },
+    "note": "Hand-made test fixture: the numbers are invented, not measured."
+  },
+  "buildings": {
+    "way/1001": {
+      "name": "Gopher Tower",
+      "status": "measured",
+      "height": 35.9,
+      "n_points": 112000,
+      "p50": 33.0,
+      "p90": 35.1,
+      "p95": 35.9,
+      "p98": 36.8,
+      "max": 38.0,
+      "ground_z": 252.1,
+      "buffered": true,
+      "flags": []
+    },
+    "relation/2001": {
+      "name": "Courtyard Hall",
+      "status": "measured",
+      "height": 18.2,
+      "n_points": 98000,
+      "p50": 16.0,
+      "p90": 17.6,
+      "p95": 18.2,
+      "p98": 19.5,
+      "max": 21.0,
+      "ground_z": 253.0,
+      "buffered": true,
+      "flags": []
+    },
+    "way/1002": {
+      "name": "West Building",
+      "status": "measured",
+      "height": 12.4,
+      "n_points": 9100,
+      "p50": 10.8,
+      "p90": 12.0,
+      "p95": 12.4,
+      "p98": 13.1,
+      "max": 14.0,
+      "ground_z": 251.7,
+      "buffered": true,
+      "flags": []
+    },
+    "way/1003": {
+      "name": "West Building",
+      "status": "measured",
+      "height": 7.9,
+      "n_points": 7400,
+      "p50": 6.5,
+      "p90": 7.5,
+      "p95": 7.9,
+      "p98": 8.6,
+      "max": 9.2,
+      "ground_z": 250.9,
+      "buffered": true,
+      "flags": []
+    },
+    "way/1004": {
+      "name": "Stadium Village Lofts",
+      "status": "not_elevated",
+      "height": null,
+      "n_points": 2400,
+      "p50": 0.1,
+      "p90": 0.4,
+      "p95": 0.6,
+      "p98": 1.2,
+      "max": 3.4,
+      "ground_z": 252.4,
+      "buffered": true,
+      "flags": []
+    },
+    "way/1005": {
+      "name": "Ticket Booth",
+      "status": "too_few_points",
+      "height": null,
+      "n_points": 12,
+      "p50": 2.0,
+      "p90": 2.8,
+      "p95": 3.0,
+      "p98": 3.1,
+      "max": 3.1,
+      "ground_z": 251.2,
+      "buffered": false,
+      "flags": [
+        "full_outline_fallback"
+      ]
+    },
+    "way/1006": {
+      "name": null,
+      "status": "too_few_points",
+      "height": null,
+      "n_points": 0,
+      "p50": null,
+      "p90": null,
+      "p95": null,
+      "p98": null,
+      "max": null,
+      "ground_z": null,
+      "buffered": true,
+      "flags": []
+    },
+    "way/1007": {
+      "name": "Pillsbury Hall",
+      "status": "measured",
+      "height": 15.1,
+      "n_points": 52000,
+      "p50": 13.0,
+      "p90": 14.6,
+      "p95": 15.1,
+      "p98": 16.0,
+      "max": 17.2,
+      "ground_z": 254.3,
+      "buffered": true,
+      "flags": []
+    },
+    "way/1008": {
+      "name": "Smith Hall",
+      "status": "measured",
+      "height": 9.8,
+      "n_points": 31000,
+      "p50": 8.1,
+      "p90": 9.4,
+      "p95": 9.8,
+      "p98": 10.5,
+      "max": 11.0,
+      "ground_z": 254.0,
+      "buffered": true,
+      "flags": []
+    },
+    "way/1009": {
+      "name": "Mayo Annex",
+      "status": "measured",
+      "height": 26.3,
+      "n_points": 76000,
+      "p50": 22.0,
+      "p90": 25.4,
+      "p95": 26.3,
+      "p98": 27.9,
+      "max": 29.5,
+      "ground_z": 249.8,
+      "buffered": true,
+      "flags": []
+    },
+    "way/1010": {
+      "name": "River Tower",
+      "status": "measured",
+      "height": 40.2,
+      "n_points": 88000,
+      "p50": 36.0,
+      "p90": 39.6,
+      "p95": 40.2,
+      "p98": 41.9,
+      "max": 43.0,
+      "ground_z": 248.6,
+      "buffered": true,
+      "flags": []
+    },
+    "way/1011": {
+      "name": "Washington Avenue Skyway",
+      "status": "measured",
+      "height": 8.3,
+      "n_points": 900,
+      "p50": 7.6,
+      "p90": 8.1,
+      "p95": 8.3,
+      "p98": 8.5,
+      "max": 9.0,
+      "ground_z": 251.5,
+      "buffered": false,
+      "flags": [
+        "full_outline_fallback",
+        "raised"
+      ]
+    },
+    "way/1012": {
+      "name": "Boundary House",
+      "status": "measured",
+      "height": 6.1,
+      "n_points": 6100,
+      "p50": 4.9,
+      "p90": 5.8,
+      "p95": 6.1,
+      "p98": 6.6,
+      "max": 7.0,
+      "ground_z": 255.0,
+      "buffered": true,
+      "flags": []
+    },
+    "way/1013": {
+      "name": "Al's Breakfast",
+      "status": "measured",
+      "height": 5.2,
+      "n_points": 4300,
+      "p50": 4.4,
+      "p90": 5.0,
+      "p95": 5.2,
+      "p98": 5.6,
+      "max": 6.0,
+      "ground_z": 250.2,
+      "buffered": true,
+      "flags": []
+    }
+  }
+}

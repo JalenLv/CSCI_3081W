@@ -1,0 +1,16 @@
+# Build directories
+/bin/
+/obj/
+
+# Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+
+# Temporary files
+*~
+*.swp
+*.tmp

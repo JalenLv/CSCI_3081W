@@ -1,0 +1,16 @@
+# Offline height pipeline for Design 1 (Writing 5).
+# PDAL is not packaged in current Debian/Ubuntu, so it comes from conda-forge.
+#   conda env create -f poc/measured-heights/environment.yml
+#   conda activate ggis-heights
+name: ggis-heights
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pdal>=2.7
+  - python-pdal>=3.4
+  - numpy>=1.26
+  - shapely>=2.0
+  - pyproj>=3.6
+  - pytest
