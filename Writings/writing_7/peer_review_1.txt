@@ -1,0 +1,17 @@
+Summary
+This commit adds index.html, a one-page Gopher GIS front end based on the team's Figma design. It has a header, a search bar, a Leaflet map centered on Coffman Memorial Union, a location info panel, and a footer. Searching "coffman" zooms the map and opens the marker popup, and the info button shows the building's details in an alert.
+
+Strengths
+The page is easy to read, with semantic elements (header, main, section, footer), short comments on each block, and consistent indentation. Leaflet is set up correctly in a few lines, including the required OpenStreetMap attribution, and the @media rule keeps the layout usable on narrow screens.
+
+Weaknesses
+Everything is hard-coded to one building: the search only matches "coffman", and Coffman's name, address and coordinates are repeated in about ten places (e.g. lines 202-208, 229, 237, 240-241, 252 and 270-274). Keeping the locations in one array of objects that the search, marker and panel all read from would make adding buildings easy. How will this page connect to Gopher GIS: through API.py, or by loading plugin output?
+
+Comments and Suggestions
+- index.html Lines 12-162 and 226-279 - Consider moving the CSS and JS into style.css and app.js.
+- index.html Lines 180-184 - The input has no <label> or aria-label for screen readers.
+- index.html Lines 186 and 211 - Prefer addEventListener over onclick attributes. Wrapping the search in a <form> would also make Enter work.
+- index.html Lines 229, 237 and 247 - Use const instead of var, since these are never reassigned.
+- index.html Lines 261 and 269 - alert() blocks the page; showing the message in the page would feel smoother.
+- index.html Lines 269-275 - This alert repeats the info panel right above the button. What should the button add?
+- Commit 3c167b7 - The author shows as "YOUR NAME HERE"; setting git config user.name will make sure you get credit. "Update HTML" could also be more specific.

@@ -1,0 +1,21 @@
+Hi! Quick heads-up: the repo link in your submission (csci-3081-students-sprint-2-design-group-3) returns 404 for me. Sprint 1 and 2 repos are only visible to each group's own members, so I can't see yours. I found the same pipeline in the ComputerVision fork (branch ConversionAlgorithm, commit 712fc72, src/core/scripts/) and reviewed that instead, so the line numbers in my next comments refer to that commit.
+
+Summary
+This is the first stage of the Computer Vision plugin: it trains a NeRF on camera rays and pixel colors so the scene can later become a 3D model. NeRF.py defines the network, the volume-rendering function render_rays, and a training loop that saves checkpoints and the final weights. main.py loads the saved weights so the model doesn't need retraining. The point cloud step from the description isn't here yet; test() renders PNG views instead.
+
+Strengths
+The tensor-shape comments in forward() and render_rays() make the math much easier to follow. Separating training (which saves nerf_weights.pth) from main.py (which only loads it) is smart given the 10+ hour run, and per-epoch checkpoints protect against crashes.
+
+Weaknesses
+Lines 1-115 match nerf.py from github.com/MaximeVandegar/Papers-in-100-Lines-of-Code almost line for line, and I didn't see it credited. Building on it is fine, but its MIT license requires keeping the copyright notice, and it would help to note which parts are your own. Also, test() relies on the globals model and device (lines 31-33): main.py sets NeRF.model but not NeRF.device, so calling NeRF.test() from it would raise a NameError. train() is defined inside if __name__ == '__main__' (line 119), so main.py can't import it either; passing these in as parameters would fix both.
+
+Comments and Suggestions
+- NeRF.py Line 7 - os is unused. It could create novel_views/ before savefig on line 39, which fails if the folder is missing.
+- NeRF.py Lines 73-74 - The shape comments leave out the "+ 3" from keeping the raw input (line 47 has it right).
+- NeRF.py Lines 89, 119 and 162 - The far-plane values disagree (0.5, 1 and 6). One block of constants for H, W, hn, hf and nb_bins would keep them in sync.
+- NeRF.py Lines 114-115 - This assumes a white background, which likely won't fit outdoor photos of buildings. Is that intended?
+- NeRF.py Lines 137 and 165 - These TODOs are already done by the lines right after them.
+- NeRF.py Lines 147-148 - Rendering all 200 test views every epoch (3,200 renders total) is likely a big share of the 10+ hours. Render a few, or only after the last epoch.
+- NeRF.py Line 153 and main.py Line 7 - Hard-coded 'cuda' crashes without an NVIDIA GPU; fall back with torch.cuda.is_available().
+- README.md - It's empty. A few lines on the data format and how to train would help.
+- Question - How will the point cloud reach GopherGIS? A file (e.g. .ply) that a C++ plugin loads?
